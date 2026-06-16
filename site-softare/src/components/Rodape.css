@@ -1,0 +1,127 @@
+.rodape {
+  background-color: #111;
+  color: #aaa;
+  padding: 2.5rem 2rem 1.5rem;
+  font-size: 14px;
+}
+
+.rodape-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0;
+  margin-bottom: 2rem;
+  margin-left: 10%;
+}
+
+.brand-nome {
+  color: #f0f0f0;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.brand-slogan {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.cnpj {
+  color: #666;
+  font-size: 12px;
+  margin-bottom: 14px;
+}
+
+.social-row {
+  display: flex;
+  gap: 10px;
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  border: 0.5px solid #333;
+  color: #999;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.15s, background 0.15s, border-color 0.15s;
+}
+
+.social-icon:hover {
+  color: #e0e0e0;
+  border-color: #555;
+  background: #1a1a1a;
+}
+
+.social-icon:active {
+  color: #fff;
+  background: #222;
+}
+
+.col-titulo {
+  color: #f0f0f0;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 12px;
+}
+
+.nav-lista {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav-lista a {
+  color: #999;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.nav-lista a:hover  { color: #d0d0d0; }
+.nav-lista a:active { color: #fff; }
+
+.contato-lista {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contato-lista li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #999;
+  font-size: 13px;
+}
+
+.contato-lista svg {
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.contato-lista a {
+  color: #999;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.contato-lista a:hover  { color: #d0d0d0; }
+.contato-lista a:active { color: #fff; }
+
+.rodape-bottom {
+  border-top: 0.5px solid #222;
+  padding-top: 1rem;
+  color: #555;
+  font-size: 12px;
+}
+

@@ -1,0 +1,69 @@
+/* src/components/Cabecalho.css */
+
+.cabecalho {
+  background-color: #000000;
+  padding-left: 0;
+  display: flex;
+
+  align-items: center;
+  height: 120px;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.226);
+  position: sticky;   /* fica fixo no topo ao rolar a página */
+}
+
+.cabecalho nav {
+  display: flex;
+  gap: 8px;
+  margin-left: 35%;
+
+}
+
+.cabecalho nav a {
+  color: #CBD5E1;
+  padding: 9px;
+  border-radius: 6px;
+  font-size: 17px;
+  transition: background-color 0.2s, color 0.2s;
+ 
+}
+
+.cabecalho nav a:hover {
+  background-color: rgba(255,255,255,0.12);
+  color: rgb(63, 105, 182);
+}
+
+/* Link da página ativa (página atual) fica destacado */
+.cabecalho nav a.ativo {
+  color: rgb(100, 35, 35);
+  font-weight: bold;
+}
+
+
+.imag {
+  margin-bottom: 19px;
+  width: 40%;
+  height: 20rem;
+ 
+}
+
+@media (max-width: 768px) {
+  .cabecalho {
+    height: auto;
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  .imag {
+    width: 60%;
+    height: auto;
+    margin-bottom: 0;
+  }
+
+  .cabecalho nav {
+    margin-left: 0;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
